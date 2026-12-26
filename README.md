@@ -1,30 +1,32 @@
 # Ahmad Haj Hamoud
 
-**Founder & Senior Software Engineer** based in **Istanbul, Türkiye**.
-Building multi-tenant e-commerce infrastructure, B2B wholesale marketplaces, AI-assisted product studios, Linux hardware utilities, and autonomous engineering workflows.
+Software engineer in Istanbul. I build **Levantra**, an e-commerce platform for merchants in Türkiye and Syria, and run **Lucinda Ferace**, the abaya brand that sells on it.
 
----
+Arabic, Turkish and English are treated as equals in everything I ship: right-to-left layouts, local currencies, and writing that sounds like a person.
 
-### What I Build
+## Products
 
-- **[Lucy Store](https://getlucystore.com)** — Multi-tenant e-commerce SaaS platform built with Astro SSR, TypeScript, and SQLite. Multilingual (AR / TR / EN), multi-currency, WhatsApp-native checkout, and zero-commission storefronts.
-- **[Al-Khan (خان التجارة)](https://han.getlucystore.com)** — B2B wholesale marketplace connecting verified factories and traders across Türkiye, Syria, and 12 export markets.
-- **[Lucy Studio](https://studio.getlucystore.com)** — AI-powered product photography studio with deterministic quality guardrails for e-commerce brands.
-- **[Lucinda Ferace](https://lucindaferace.com)** — Luxury modest fashion & abaya e-commerce brand, flagship showcase running on Lucy Store.
-- **MyOMEN** — Native Linux control center for HP OMEN laptops on Ubuntu (thermals, fan curves, power profiles, RGB, and hardware tuning).
+| | |
+|---|---|
+| **[Levantra Store](https://levantra.app)** | Online stores with WhatsApp orders and cash on delivery, in Arabic, Turkish, English and French |
+| **[Levantra Studio](https://studio.levantra.app)** | Turns phone photos into product pictures and short videos, and checks that colour and details stay true |
+| **[Levantra Han](https://han.levantra.app)** | Wholesale market where traders list and buy directly from each other |
+| **[Aura](https://levantra.app/aura)** | Plans and publishes social media posts |
+| **[Lucinda Ferace](https://lucindaferace.com)** | Abayas, retail and wholesale. The store that tests every Levantra feature first |
 
----
+The product code is private. These projects are public:
 
-### Core Stack
+- **[myomen-linux](https://github.com/hajhamouddev/myomen-linux)**: fans, power and keyboard control for an HP OMEN laptop on Linux, with a patched kernel driver
+- **[diagnostics](https://github.com/hajhamouddev/diagnostics)**: a workspace that makes AI coding agents prove a bug's cause before editing code
+- **[agent-skills](https://github.com/hajhamouddev/agent-skills)**: skills I wrote for AI agents, including natural Syrian Arabic and Turkish
 
-- **Web & Backend:** TypeScript, Astro SSR, Node.js, Python (FastAPI), SQLite, PostgreSQL, Docker, Caddy
-- **Mobile:** Flutter (Android / iOS)
-- **Systems & AI:** Multi-agent orchestration, MCP tooling, deterministic verification pipelines, Linux systems engineering (Ubuntu / GNOME)
+## What I work with
 
----
+**Web:** TypeScript, Astro, Node.js, SQLite, Docker, Caddy<br>
+**Backend and AI:** Python, FastAPI, MCP servers, image and video pipelines<br>
+**Mobile:** Flutter<br>
+**Systems:** Linux, kernel driver patches, PySide6
 
-### Connect
+## Contact
 
-- Web: [getlucystore.com](https://getlucystore.com)
-- Wholesale: [han.getlucystore.com](https://han.getlucystore.com)
-- Brand: [lucindaferace.com](https://lucindaferace.com)
+[mail@hajhamoud.com](mailto:mail@hajhamoud.com) · [levantra.app](https://levantra.app) · [lucindaferace.com](https://lucindaferace.com)
