@@ -1,3 +1,5 @@
+<img src="assets/avatar.png" width="120" alt="HajHamoud" align="right" />
+
 # Ahmad Haj Hamoud
 
 Software engineer in Istanbul. I build **Levantra**, an e-commerce platform for merchants in Türkiye and Syria, and run **Lucinda Ferace**, the abaya brand that sells on it.
