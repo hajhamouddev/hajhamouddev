@@ -1,10 +1,10 @@
 # Ahmad Haj Hamoud
 
-Software engineer in Istanbul. I build **Levantra**, an e-commerce platform for merchants in Türkiye and Syria, and run **Lucinda Ferace**, the abaya brand that sells on it.
+Software engineer in Istanbul and a graduate of **Üsküdar University**. I build **Levantra**, an e-commerce platform for merchants in Türkiye and Syria, and run **Lucinda Ferace**, the abaya brand that sells on it.
 
 Arabic, Turkish and English are treated as equals in everything I ship: right-to-left layouts, local currencies, and writing that sounds like a person.
 
-## Products
+## My main projects
 
 | | |
 |---|---|
@@ -27,6 +27,8 @@ The product code is private. These projects are public:
 **Mobile:** Flutter<br>
 **Systems:** Linux, kernel driver patches, PySide6
 
-## Contact
+## Links
 
-[mail@hajhamoud.com](mailto:mail@hajhamoud.com) · [levantra.app](https://levantra.app) · [lucindaferace.com](https://lucindaferace.com)
+[levantra.app](https://levantra.app) · [studio.levantra.app](https://studio.levantra.app) · [han.levantra.app](https://han.levantra.app) · [levantra.app/aura](https://levantra.app/aura) · [lucindaferace.com](https://lucindaferace.com)
+
+Write to me: [mail@hajhamoud.com](mailto:mail@hajhamoud.com)
