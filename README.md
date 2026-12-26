@@ -1,59 +1,34 @@
-<div align="center">
-
-<img src="assets/avatar.png" width="140" alt="HajHamoud" />
+<img src="assets/avatar.png" width="120" alt="HajHamoud" align="right" />
 
 # Ahmad Haj Hamoud
 
-Founder & software engineer. I build commerce platforms, B2B marketplaces and Flutter apps for merchants in Türkiye, Syria and the Gulf.
+Software engineer in Istanbul. I build **Levantra**, an e-commerce platform for merchants in Türkiye and Syria, and run **Lucinda Ferace**, the abaya brand that sells on it.
 
-</div>
+Arabic, Turkish and English are treated as equals in everything I ship: right-to-left layouts, local currencies, and writing that sounds like a person.
 
----
+## Products
 
-### What I build
+| | |
+|---|---|
+| **[Levantra Store](https://levantra.app)** | Online stores with WhatsApp orders and cash on delivery, in Arabic, Turkish, English and French |
+| **[Levantra Studio](https://studio.levantra.app)** | Turns phone photos into product pictures and short videos, and checks that colour and details stay true |
+| **[Levantra Han](https://han.levantra.app)** | Wholesale market where traders list and buy directly from each other |
+| **[Aura](https://levantra.app/aura)** | Plans and publishes social media posts |
+| **[Lucinda Ferace](https://lucindaferace.com)** | Abayas, retail and wholesale. The store that tests every Levantra feature first |
 
-- **Levantra** — the next generation of my commerce platform: online stores, Studio and the Han wholesale market in one product. Launching at `levantra.app`.
-- **[Lucy Store](https://getlucystore.com)** — multi-tenant e-commerce SaaS: Astro SSR, TypeScript and SQLite. Arabic / Turkish / English, multi-currency, WhatsApp-native checkout.
-- **[Han — خان التجارة](https://han.getlucystore.com)** — B2B wholesale marketplace connecting factories and traders across Türkiye, Syria and the Gulf.
-- **[Lucy Studio](https://studio.getlucystore.com)** — AI product photography for e-commerce brands, with quality checks on every image.
-- **Lucy Store merchant app** — Flutter app for store owners: orders, products, customers, push notifications, biometric sign-in.
-- **[Lucinda Ferace](https://lucindaferace.com)** — modest fashion & abaya brand, running on Lucy Store.
-- **MyOMEN** — native Linux control center for HP OMEN laptops on Ubuntu: thermals, fan curves, power profiles, RGB.
-- **[Agent skills](https://github.com/hajhamouddev/agent-skills)** — skills I wrote for AI coding agents: Syrian Arabic, Turkish, design and multi-agent workflows.
+The product code is private. These projects are public:
 
----
+- **[myomen-linux](https://github.com/hajhamouddev/myomen-linux)**: fans, power and keyboard control for an HP OMEN laptop on Linux, with a patched kernel driver
+- **[diagnostics](https://github.com/hajhamouddev/diagnostics)**: a workspace that makes AI coding agents prove a bug's cause before editing code
+- **[agent-skills](https://github.com/hajhamouddev/agent-skills)**: skills I wrote for AI agents, including natural Syrian Arabic and Turkish
 
-### Stack & tools
+## What I work with
 
-**Web & backend**
-<br/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+**Web:** TypeScript, Astro, Node.js, SQLite, Docker, Caddy<br>
+**Backend and AI:** Python, FastAPI, MCP servers, image and video pipelines<br>
+**Mobile:** Flutter<br>
+**Systems:** Linux, kernel driver patches, PySide6
 
-**Mobile**
-<br/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-<img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
-<img src="https://img.shields.io/badge/Codemagic-F45E3F?style=flat-square&logo=codemagic&logoColor=white" alt="Codemagic" />
+## Contact
 
-**Infra & tooling**
-<br/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white" alt="Caddy" />
-<img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
-
----
-
-<div align="center">
-
-[getlucystore.com](https://getlucystore.com) · [han.getlucystore.com](https://han.getlucystore.com) · [lucindaferace.com](https://lucindaferace.com)
-
-</div>
+[mail@hajhamoud.com](mailto:mail@hajhamoud.com) · [levantra.app](https://levantra.app) · [lucindaferace.com](https://lucindaferace.com)
