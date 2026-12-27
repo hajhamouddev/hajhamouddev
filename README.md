@@ -18,7 +18,6 @@ The product code is private. These projects are public:
 
 - **[myomen-linux](https://github.com/hajhamouddev/myomen-linux)**: fans, power and keyboard control for an HP OMEN laptop on Linux, with a patched kernel driver
 - **[diagnostics](https://github.com/hajhamouddev/diagnostics)**: a workspace that makes AI coding agents prove a bug's cause before editing code
-- **[agent-skills](https://github.com/hajhamouddev/agent-skills)**: skills I wrote for AI agents, including natural Syrian Arabic and Turkish
 
 ## What I work with
 
